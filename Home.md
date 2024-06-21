@@ -78,7 +78,7 @@ The best nondestructive way to do this is to assign the category using a Module 
 {
   %VABORGANIZER
   {
-    organizerSubcategory = theCategoryYouWant
+    %organizerSubcategory = theCategoryYouWant
   }
 }
 ```
