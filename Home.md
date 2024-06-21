@@ -1,6 +1,5 @@
-Welcome to the VABOrganizer wiki!
-
 # Bulkhead Tags
+This section describes configuration options for the Bulkhead Tags feature of the mod.
 ## Notes on Profiles
 ### How they Work
 Bulkhead profiles determine what tag shows on a part in the Editor. They are defined in part configs as part of stock data and look like this:
@@ -15,9 +14,9 @@ If you want to change the tag shown for a part, you can edit the tags in the con
 ### Tag Color Conventions
 I've set things up so that tag color broadly corresponds to bulkhead size, starting in the reds for small sizes and proceeding through hues as size increases. What this means is that if you add a new size between two existing sizes, you should choose a color that fits between them. 
 
-## Creating and Editing Bulkhead Profiles
+## Creating and Editing Bulkhead Tag Profiles
 
-Creating profiles is pretty easy. Just add an empty `.cfg` file in your GameData folder and add nodes as follows:
+Creating tags associated with a bulkhead profile is pretty easy. Just add an empty `.cfg` file in your GameData folder and add nodes as follows:
 
 ```
 ORGANIZERBULKHEAD
@@ -28,11 +27,11 @@ ORGANIZERBULKHEAD
   Size = 0.625
   // the localization tag for the label in the UI
   Label = #LOC_VABOrganizer_Bulkhead_size0
-  // The RBG color of the tag in the UI
+  // The RGB color of the tag in the UI
   Color = 0.7, 0.21, 0.21
 }
 ```
-
+They can also be edited with Module Manager patches as needed. 
 ```
 @ORGANIZERBULKHEAD[size0]
 {
@@ -40,8 +39,9 @@ ORGANIZERBULKHEAD
   @Size = 0 
 }
 ```
-
-# Creating and Editing Subcategories
+# Subcategories
+This section describes configuration options for the Subcategory feature of the mod.
+## Creating and Editing Subcategories
 
 Creating subcategories is pretty easy. Just add an empty `.cfg` file in your GameData folder and add nodes as follows:
 ```
@@ -63,7 +63,7 @@ Subcategories can be edited with ModuleManager patches as any other ConfigNode d
   @Priority = 1
 }
 ```
-# Assigning parts to Subcategories
+## Assigning parts to Subcategories
 To assign a part to a subcategory, you add a config block to the part's config file:
 ```
 VABORGANIZER
