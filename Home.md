@@ -51,8 +51,12 @@ ORGANIZERSUBCATEGORY
   name = sas  
   // the localization key that defines the UI name of the category
   Label = #LOC_VABOrganizer_Subcategory_reactionWheels
-  // The priority of the category in the UI. Higher numbers show up first
+  // The priority of the aubcategory in the UI. Higher numbers show up later
   Priority = 15
+  // The priority of the subcategory over sets of other categories in the UI. This is relevant when doing searches or custom categories. 
+  // CategoryPriority is used for sorting before Priority, so all categories with a high CategoryPriority will appear after others. even if
+  // their Priority is low
+  CategoryPriority = 15
 }
 ```
 Subcategories can be edited with ModuleManager patches as any other ConfigNode data, e.g.
@@ -61,6 +65,8 @@ Subcategories can be edited with ModuleManager patches as any other ConfigNode d
 {
   // Change the priority because I love SAS units
   @Priority = 1
+  // Change the category priority because I love SAS units above all else
+  @CategoryPriority = 0
 }
 ```
 ## Assigning parts to Subcategories
